@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" width="1120" height="280" role="img" aria-label="Minimal Persian RAG pipeline diagram">
+  <rect width="1120" height="280" fill="#101829"/>
+  <rect x="0" y="0" width="1120" height="46" fill="#18233a"/>
+  <line x1="0" y1="46" x2="1120" y2="46" stroke="#2c3a57" stroke-width="1"/>
+  <rect x="24" y="17" width="12" height="12" fill="#f0a35e"/>
+  <text x="48" y="28" fill="#ffffff" font-family="-apple-system,Segoe UI,sans-serif" font-size="14.5" font-weight="800">Minimal Persian RAG Pipeline — Zero External Vector DB Required</text>
+  <text x="1096" y="28" text-anchor="end" fill="#8fb0ee" font-family="ui-monospace,Menlo,monospace" font-size="11.5">examples/rag_minimal.py</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(32 82)">
+    <rect width="180" height="122" fill="#18233a" stroke="#4c78c2" stroke-width="1.2"/>
+    <text x="90" y="34" text-anchor="middle" fill="#8fb0ee" font-family="ui-monospace,Menlo,monospace" font-size="11" font-weight="700">STEP 1</text>
+    <text x="90" y="64" text-anchor="middle" fill="#ffffff" font-family="-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="800">Persian Docs</text>
+    <text x="90" y="88" text-anchor="middle" fill="#a9b2c6" font-family="-apple-system,Segoe UI,sans-serif" font-size="11.5">Normalize &amp; split</text>
+    <text x="90" y="106" text-anchor="middle" fill="#a9b2c6" font-family="ui-monospace,Menlo,monospace" font-size="10.5">chunk_text(overlap)</text>
+  </g>
+  <path d="M212 143 H246" stroke="#8fb0ee" stroke-width="2"/>
+  <polygon points="246,143 237,138 237,148" fill="#8fb0ee"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(250 82)">
+    <rect width="180" height="122" fill="#18233a" stroke="#4c78c2" stroke-width="1.2"/>
+    <text x="90" y="34" text-anchor="middle" fill="#8fb0ee" font-family="ui-monospace,Menlo,monospace" font-size="11" font-weight="700">STEP 2</text>
+    <text x="90" y="64" text-anchor="middle" fill="#ffffff" font-family="-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="800">Embeddings</text>
+    <text x="90" y="88" text-anchor="middle" fill="#a9b2c6" font-family="-apple-system,Segoe UI,sans-serif" font-size="11.5">IranRouter /v1</text>
+    <text x="90" y="106" text-anchor="middle" fill="#a9b2c6" font-family="ui-monospace,Menlo,monospace" font-size="10.5">create_embeddings()</text>
+  </g>
+  <path d="M430 143 H464" stroke="#8fb0ee" stroke-width="2"/>
+  <polygon points="464,143 455,138 455,148" fill="#8fb0ee"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(468 82)">
+    <rect width="180" height="122" fill="#18233a" stroke="#f0a35e" stroke-width="1.4"/>
+    <text x="90" y="34" text-anchor="middle" fill="#f0a35e" font-family="ui-monospace,Menlo,monospace" font-size="11" font-weight="700">STEP 3</text>
+    <text x="90" y="64" text-anchor="middle" fill="#ffffff" font-family="-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="800">Top-K Search</text>
+    <text x="90" y="88" text-anchor="middle" fill="#a9b2c6" font-family="-apple-system,Segoe UI,sans-serif" font-size="11.5">In-memory ranking</text>
+    <text x="90" y="106" text-anchor="middle" fill="#a9b2c6" font-family="ui-monospace,Menlo,monospace" font-size="10.5">cosine_similarity()</text>
+  </g>
+  <path d="M648 143 H682" stroke="#f0a35e" stroke-width="2"/>
+  <polygon points="682,143 673,138 673,148" fill="#f0a35e"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(686 82)">
+    <rect width="180" height="122" fill="#27457f" stroke="#8fb0ee" stroke-width="1.4"/>
+    <text x="90" y="34" text-anchor="middle" fill="#dbe8ff" font-family="ui-monospace,Menlo,monospace" font-size="11" font-weight="700">STEP 4</text>
+    <text x="90" y="64" text-anchor="middle" fill="#ffffff" font-family="-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="800">Prompt + Context</text>
+    <text x="90" y="88" text-anchor="middle" fill="#dbe8ff" font-family="-apple-system,Segoe UI,sans-serif" font-size="11.5">Grounding instructions</text>
+    <text x="90" y="106" text-anchor="middle" fill="#dbe8ff" font-family="ui-monospace,Menlo,monospace" font-size="10.5">create_chat_model()</text>
+  </g>
+  <path d="M866 143 H900" stroke="#f0a35e" stroke-width="2"/>
+  <polygon points="900,143 891,138 891,148" fill="#f0a35e"/>
+
+  <!-- Step 5 -->
+  <g transform="translate(904 82)">
+    <rect width="184" height="122" fill="#c7682b"/>
+    <text x="92" y="34" text-anchor="middle" fill="#fff3e8" font-family="ui-monospace,Menlo,monospace" font-size="11" font-weight="700">OUTPUT</text>
+    <text x="92" y="64" text-anchor="middle" fill="#ffffff" font-family="-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="800">Grounded Answer</text>
+    <text x="92" y="88" text-anchor="middle" fill="#fff3e8" font-family="-apple-system,Segoe UI,sans-serif" font-size="11.5">Accurate Persian reply</text>
+    <text x="92" y="106" text-anchor="middle" fill="#fff3e8" font-family="ui-monospace,Menlo,monospace" font-size="10.5">+ cited top-K chunks</text>
+  </g>
+
+  <!-- Bottom note -->
+  <text x="560" y="246" text-anchor="middle" fill="#8fb0ee" font-family="-apple-system,Segoe UI,sans-serif" font-size="12">Pure-Python cosine retrieval &amp; chunking included — swap in FAISS, Chroma, or Qdrant anytime.</text>
+</svg>

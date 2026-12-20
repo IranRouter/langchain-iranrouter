@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="1120" height="340" role="img" aria-label="langchain-iranrouter architecture diagram">
+  <rect width="1120" height="340" fill="#ffffff"/>
+  <rect x="1" y="1" width="1118" height="338" fill="none" stroke="#eaecf0" stroke-width="2"/>
+
+  <!-- Header bar -->
+  <rect x="0" y="0" width="1120" height="48" fill="#f8f9fc"/>
+  <line x1="0" y1="48" x2="1120" y2="48" stroke="#eaecf0" stroke-width="1"/>
+  <rect x="24" y="18" width="12" height="12" fill="#c7682b"/>
+  <text x="48" y="30" fill="#151a26" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15" font-weight="800">Architecture — How langchain-iranrouter Routes Requests</text>
+  <text x="1096" y="30" text-anchor="end" fill="#606b7d" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">HTTPS · Zero Secret Leaks</text>
+
+  <!-- Layer 1: Application -->
+  <g transform="translate(36 88)">
+    <rect width="206" height="206" fill="#f4f6fb" stroke="#d2d7e0" stroke-width="1.5"/>
+    <rect width="206" height="32" fill="#101829"/>
+    <text x="103" y="21" text-anchor="middle" fill="#ffffff" font-family="-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700">1. YOUR APPLICATION</text>
+
+    <rect x="16" y="50" width="174" height="34" fill="#ffffff" stroke="#d2d7e0"/>
+    <text x="103" y="72" text-anchor="middle" fill="#151a26" font-family="ui-monospace,Menlo,monospace" font-size="12">LCEL Chains &amp; Stream</text>
+
+    <rect x="16" y="96" width="174" height="34" fill="#ffffff" stroke="#d2d7e0"/>
+    <text x="103" y="118" text-anchor="middle" fill="#151a26" font-family="ui-monospace,Menlo,monospace" font-size="12">@tool Agents</text>
+
+    <rect x="16" y="142" width="174" height="34" fill="#ffffff" stroke="#d2d7e0"/>
+    <text x="103" y="164" text-anchor="middle" fill="#151a26" font-family="ui-monospace,Menlo,monospace" font-size="12">Persian RAG Pipelines</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M242 191 H292" stroke="#27457f" stroke-width="2.5"/>
+  <polygon points="292,191 282,185 282,197" fill="#27457f"/>
+
+  <!-- Layer 2: langchain-iranrouter -->
+  <g transform="translate(296 88)">
+    <rect width="256" height="206" fill="#eef3fb" stroke="#27457f" stroke-width="1.5"/>
+    <rect width="256" height="32" fill="#27457f"/>
+    <text x="128" y="21" text-anchor="middle" fill="#ffffff" font-family="-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700">2. langchain-iranrouter</text>
+
+    <rect x="16" y="48" width="224" height="38" fill="#ffffff" stroke="#dce6f7"/>
+    <text x="128" y="65" text-anchor="middle" fill="#192e56" font-family="ui-monospace,Menlo,monospace" font-size="11.5" font-weight="700">create_chat_model()</text>
+    <text x="128" y="80" text-anchor="middle" fill="#465268" font-family="-apple-system,Segoe UI,sans-serif" font-size="10.5">ChatOpenAI · timeouts · defaults</text>
+
+    <rect x="16" y="96" width="224" height="38" fill="#ffffff" stroke="#dce6f7"/>
+    <text x="128" y="113" text-anchor="middle" fill="#192e56" font-family="ui-monospace,Menlo,monospace" font-size="11.5" font-weight="700">create_embeddings()</text>
+    <text x="128" y="128" text-anchor="middle" fill="#465268" font-family="-apple-system,Segoe UI,sans-serif" font-size="10.5">check_embedding_ctx_length=False</text>
+
+    <rect x="16" y="144" width="224" height="46" fill="#fff3e8" stroke="#f0a35e"/>
+    <text x="128" y="162" text-anchor="middle" fill="#8f4319" font-family="ui-monospace,Menlo,monospace" font-size="11.5" font-weight="700">Security &amp; Error Guards</text>
+    <text x="128" y="178" text-anchor="middle" fill="#8f4319" font-family="-apple-system,Segoe UI,sans-serif" font-size="10.5">HTTPS check · CRLF block · Redaction</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M552 191 H602" stroke="#c7682b" stroke-width="2.5"/>
+  <polygon points="602,191 592,185 592,197" fill="#c7682b"/>
+  <text x="577" y="178" text-anchor="middle" fill="#8f4319" font-family="ui-monospace,Menlo,monospace" font-size="10" font-weight="700">Bearer ir-</text>
+
+  <!-- Layer 3: IranRouter Gateway -->
+  <g transform="translate(606 88)">
+    <rect width="222" height="206" fill="#1c212b" stroke="#101829" stroke-width="1.5"/>
+    <rect width="222" height="32" fill="#c7682b"/>
+    <text x="111" y="21" text-anchor="middle" fill="#ffffff" font-family="-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700">3. IRANROUTER GATEWAY</text>
+
+    <text x="111" y="64" text-anchor="middle" fill="#f0a35e" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700">iranrouter.com/v1</text>
+    <line x1="24" y1="80" x2="198" y2="80" stroke="#2c3341"/>
+
+    <text x="24" y="106" fill="#d7dbe6" font-family="ui-monospace,Menlo,monospace" font-size="11">POST /chat/completions</text>
+    <text x="24" y="128" fill="#d7dbe6" font-family="ui-monospace,Menlo,monospace" font-size="11">POST /embeddings</text>
+    <text x="24" y="150" fill="#d7dbe6" font-family="ui-monospace,Menlo,monospace" font-size="11">GET  /models</text>
+    <line x1="24" y1="166" x2="198" y2="166" stroke="#2c3341"/>
+    <text x="111" y="188" text-anchor="middle" fill="#8fb0ee" font-family="-apple-system,Segoe UI,sans-serif" font-size="11">Smart Failover · Rial Billing</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 (fan out) -->
+  <path d="M828 191 H862 M862 118 V264 M862 118 H886 M862 167 H886 M862 216 H886 M862 264 H886" fill="none" stroke="#465268" stroke-width="2"/>
+  <polygon points="886,118 878,113 878,123" fill="#465268"/>
+  <polygon points="886,167 878,162 878,172" fill="#465268"/>
+  <polygon points="886,216 878,211 878,221" fill="#465268"/>
+  <polygon points="886,264 878,259 878,269" fill="#465268"/>
+
+  <!-- Layer 4: Providers -->
+  <g transform="translate(888 96)">
+    <rect width="196" height="40" fill="#f8f9fc" stroke="#d2d7e0"/>
+    <rect width="5" height="40" fill="#27457f"/>
+    <text x="20" y="25" fill="#151a26" font-family="-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="700">OpenAI · GPT / o-series</text>
+  </g>
+  <g transform="translate(888 145)">
+    <rect width="196" height="40" fill="#f8f9fc" stroke="#d2d7e0"/>
+    <rect width="5" height="40" fill="#c7682b"/>
+    <text x="20" y="25" fill="#151a26" font-family="-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="700">Anthropic · Claude</text>
+  </g>
+  <g transform="translate(888 194)">
+    <rect width="196" height="40" fill="#f8f9fc" stroke="#d2d7e0"/>
+    <rect width="5" height="40" fill="#4c78c2"/>
+    <text x="20" y="25" fill="#151a26" font-family="-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="700">Google Gemini · Grok</text>
+  </g>
+  <g transform="translate(888 243)">
+    <rect width="196" height="40" fill="#f8f9fc" stroke="#d2d7e0"/>
+    <rect width="5" height="40" fill="#101829"/>
+    <text x="20" y="25" fill="#151a26" font-family="-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="700">DeepSeek · Qwen · 570+</text>
+  </g>
+</svg>

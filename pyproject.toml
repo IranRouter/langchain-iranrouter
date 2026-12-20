@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langchain-iranrouter"
+version = "1.0.0"
+description = "Drop-in LangChain helpers, RAG utilities, and security guards for IranRouter (iranrouter.com)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "IranRouter", email = "contact@iranrouter.com" }]
+keywords = ["langchain", "iranrouter", "llm", "rag", "openai-compatible", "persian", "iran"]
+dependencies = []
+
+[project.optional-dependencies]
+langchain = ["langchain-openai>=1.8.0,<2", "langchain-core>=1.0.0,<2", "pydantic>=2.0,<3"]
+dev = ["ruff>=0.17.0"]
+
+[project.urls]
+Homepage = "https://iranrouter.com/fa/docs/guides/tools"
+Documentation = "https://iranrouter.github.io/langchain-iranrouter/"
+Repository = "https://github.com/IranRouter/langchain-iranrouter"
+
+[tool.setuptools.packages.find]
+include = ["langchain_iranrouter*"]
