@@ -35,7 +35,7 @@
 
 پکیج **`langchain-iranrouter`** یک لایه کمکی تمیز، صفر-وابستگی و امن برای اتصال **LangChain** (`ChatOpenAI`، `OpenAIEmbeddings`، زنجیره‌های **LCEL**، ابزارهای `@tool`، خروجی ساختاریافته **Pydantic** و **RAG فارسی**) به درگاه رسمی **ایران روتر** ([iranrouter.com](https://iranrouter.com/fa?utm_source=github&utm_medium=readme&utm_campaign=langchain-iranrouter)) است.
 
-با **ایران روتر** می‌توانید با یک کلید واحد `ir-` و پرداخت ریالی (بدون نیاز به کارت خارجی) به بیش از **۵۷۰ مدل هوش مصنوعی** دسترسی داشته باشید. تنها وب‌سایت رسمی ایران روتر [iranrouter.com](https://iranrouter.com/fa?utm_source=github&utm_medium=readme&utm_campaign=langchain-iranrouter) است.
+با **ایران روتر** می‌توانید با یک کلید واحد `ir-` و پرداخت ریالی (بدون نیاز به کارت خارجی) به بیش از **۵۰۰ مدل هوش مصنوعی** دسترسی داشته باشید. تنها وب‌سایت رسمی ایران روتر [iranrouter.com](https://iranrouter.com/fa?utm_source=github&utm_medium=readme&utm_campaign=langchain-iranrouter) است.
 
 ### معماری و مسیر امن درخواست‌ها
 
@@ -136,7 +136,7 @@ flowchart LR
   B -->|"HTTPS + Bearer ir-"| C["IranRouter Gateway\niranrouter.com/v1"]
   C --> D["GPT / o-series"]
   C --> E["Claude"]
-  C --> F["Gemini / DeepSeek / 570+"]
+  C --> F["Gemini / DeepSeek / 500+"]
 ```
 
 ### Minimal Persian RAG Pipeline
